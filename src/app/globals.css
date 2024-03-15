@@ -2,7 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&family=Oxygen:wght@300;400;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
 :root {
+  --font-inter: 'Oxygen', sans-serif;
+  --font-madimi-one: 'Madimi One', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
   --foreground-rgb: 0, 0, 0;
   --background-start-rgb: 214, 219, 220;
   --background-end-rgb: 255, 255, 255;
