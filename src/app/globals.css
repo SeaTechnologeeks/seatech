@@ -1,11 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&family=Oxygen:wght@300;400;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Madimi+One&family=Oxygen:wght@300;400;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
-
-
 :root {
+  --color-primary: #FAFAFA;
+  --color-secondary: #D8D9F8;
+  --color-redi: #3A3B7B;
+  --color-purple-lite: #3A3B7B;
+  --color-purple: #3D3FBD;
+  --color-grey:#4A5568;
+  --gradient-radial: radial-gradient(var(--tw-gradient-stops));
+  --gradient-conic: conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops));
+  
+  
   --font-inter: 'Oxygen', sans-serif;
   --font-madimi-one: 'Madimi One', sans-serif;
   --font-raleway: 'Raleway', sans-serif;
@@ -37,3 +47,5 @@ body {
     text-wrap: balance;
   }
 }
+
+

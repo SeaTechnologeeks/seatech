@@ -11,7 +11,7 @@ export default function Home() {
     // Simulate a delay to showcase the loader
     const delay = setTimeout(() => {
       setIsLoading(false);
-    }, 5000);
+    }, 1000);
 
     // Clean up function to clear the timeout
     return () => clearTimeout(delay);
